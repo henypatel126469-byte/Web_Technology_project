@@ -1,0 +1,408 @@
+<!DOCTYPE html>
+
+<head>
+
+  <title>Admin Panel</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, sans-serif;
+    }
+
+    body {
+      display: flex;
+      min-height: 100vh;
+      background: #f4f6f9;
+      color: #333;
+    }
+
+    /* Sidebar */
+    .sidebar {
+      width: 220px;
+      background: #2c3e50;
+      color: #fff;
+      position: fixed;
+      top: 0;
+      bottom: 0;
+      left: 0;
+    }
+
+    .sidebar h2 {
+      text-align: center;
+      padding: 15px;
+      font-size: 18px;
+      background: #1a252f;
+    }
+
+    .sidebar ul {
+      list-style: none;
+      margin-top: 15px;
+    }
+
+    .sidebar ul li {
+      padding: 12px 18px;
+    }
+
+    .sidebar ul li a {
+      text-decoration: none;
+      color: #ecf0f1;
+      display: block;
+      font-size: 14px;
+    }
+
+    .sidebar ul li:hover {
+      background: #34495e;
+    }
+
+    /* Main content */
+    .main {
+      margin-left: 220px;
+      flex: 1;
+      padding: 20px;
+    }
+
+    /* Topbar */
+    .topbar {
+      background: #fff;
+      padding: 10px 15px;
+      border: 1px solid #ddd;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 20px;
+    }
+
+    .search-box input {
+      padding: 6px 10px;
+      border: 1px solid #ccc;
+      border-radius: 3px;
+      width: 220px;
+    }
+
+    .profile {
+      font-weight: bold;
+      color: #2c3e50;
+      font-size: 14px;
+    }
+
+    /* Dashboard cards */
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 15px;
+      margin-bottom: 20px;
+    }
+
+    .card {
+      background: #fff;
+      padding: 15px;
+      border: 1px solid #ddd;
+      text-align: center;
+    }
+
+    .card h3 {
+      font-size: 14px;
+      margin-bottom: 8px;
+      color: #555;
+    }
+
+    .card p {
+      font-size: 20px;
+      font-weight: bold;
+      color: #3498db;
+    }
+
+    /* Tables */
+    .table-card {
+      background: #fff;
+      padding: 15px;
+      margin-bottom: 20px;
+      border: 1px solid #ddd;
+    }
+
+    .table-card h2 {
+      font-size: 16px;
+      margin-bottom: 10px;
+      color: #2c3e50;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+    }
+
+    table,
+    th,
+    td {
+      border: 1px solid #ddd;
+    }
+
+    th,
+    td {
+      padding: 8px;
+      text-align: left;
+      font-size: 14px;
+    }
+
+    th {
+      background: #2c3e50;
+      color: #fff;
+    }
+
+    tr:nth-child(even) {
+      background: #f9f9f9;
+    }
+
+    .actions {
+      display: flex;
+      gap: 6px;
+    }
+
+    .btn {
+      padding: 4px 8px;
+      border: none;
+      border-radius: 3px;
+      cursor: pointer;
+      font-size: 13px;
+    }
+
+    .btn-edit {
+      background: #3498db;
+      color: #fff;
+    }
+
+    .btn-edit:hover {
+      background: #2980b9;
+    }
+
+    .btn-delete {
+      background: #e74c3c;
+      color: #fff;
+    }
+
+    .btn-delete:hover {
+      background: #c0392b;
+    }
+  </style>
+</head>
+
+<body>
+  <div class="sidebar">
+    <h2>Admin Panel</h2>
+    <ul>
+      <li><a href="adminpanel.html">🏠 Home</a></li>
+      <li><a href="contactpage.html">📞 Contact</a></li>
+      <li><a href="Anaylitc.html">📊 Analytics</a></li>
+      <li><a href="../ALL pages/index.html">🔙 Back to Website</a></li>
+    </ul>
+  </div>
+
+  <div class="main">
+    <div class="topbar">
+      <div class="search-box">
+        <input type="text" placeholder="Search...">
+      </div>
+      <div class="profile">👤 Admin</div>
+    </div>
+
+    <!-- Dashboard Stats -->
+    <div class="cards">
+      <div class="card">
+        <h3>Total Games</h3>
+        <p>5408</p>
+      </div>
+
+      <div class="card">
+        <h3>Total Users</h3>
+        <p>308k</p>
+      </div>
+
+      <div class="card">
+        <h3>Current Month New User</h3>
+        <p>₹1250k</p>
+      </div>
+
+      <div class="card">
+        <h3>Total Orders</h3>
+        <p>104k</p>
+      </div>
+
+      <div class="card">
+        <h3>Total Revenue</h3>
+        <p>₹1840k</p>
+      </div>
+
+      <div class="card">
+        <h3>Current Month Revenue</h3>
+        <p>₹108k</p>
+      </div>
+    </div>
+
+    <!-- Games Table -->
+    <div class="table-card">
+      <h2> Top Most Games Played by Player</h2>
+      <table>
+        <tr>
+          <th>ID</th>
+          <th>Game Name</th>
+          <th>Price</th>
+          <th>Actions</th>
+        </tr>
+
+        <tr>
+          <td>1</td>
+          <td>Fortnite</td>
+          <td>₹2,499</td>
+          <td class="actions">
+            <button class="btn btn-edit">Edit</button>
+            <button class="btn btn-delete">Delete</button>
+          </td>
+        </tr>
+
+        <tr>
+          <td>2</td>
+          <td>Valorant</td>
+          <td>₹1,999</td>
+          <td class="actions">
+            <button class="btn btn-edit">Edit</button>
+            <button class="btn btn-delete">Delete</button>
+          </td>
+        </tr>
+
+        <tr>
+          <td>3</td>
+          <td>GTA V</td>
+          <td>₹2,999</td>
+          <td class="actions">
+            <button class="btn btn-edit">Edit</button>
+            <button class="btn btn-delete">Delete</button>
+          </td>
+        </tr>
+
+        <tr>
+          <td>4</td>
+          <td>Call of Duty</td>
+          <td>₹3,799</td>
+          <td class="actions">
+            <button class="btn btn-edit">Edit</button>
+            <button class="btn btn-delete">Delete</button>
+          </td>
+        </tr>
+
+      </table>
+    </div>
+
+    <!-- Users Table -->
+    <div class="table-card">
+      <h2>Time Spend On Games in Month</h2>
+      <table>
+        <tr>
+          <th>User ID</th>
+          <th>Username</th>
+          <th>Email</th>
+            <th>Time Spend on Games</th>
+        </tr>
+
+        <tr>
+          <td>1</td>
+          <td>Yogesh</td>
+          <td>yogesh@gmail.com</td>
+          <td>150 hours</td>
+        </tr>
+
+        <tr>
+          <td>2</td>
+          <td>Rudra</td>
+          <td>rudra@gmail.com</td>
+           <td>148 hours</td>
+        </tr>
+
+        <tr>
+          <td>3</td>
+          <td>Sumit</td>
+          <td>sumit@gmail.com</td>
+           <td>145 hours</td>
+        </tr>
+
+        <tr>
+          <td>4</td>
+          <td>Mahesh</td>
+          <td>mahesh@gmail.com</td>
+           <td>142 hours</td>
+        </tr>
+
+        <tr>
+          <td>5</td>
+          <td>Rahul</td>
+          <td>rahul@gmail.com</td>
+           <td>140 hours</td>
+        </tr>
+
+
+      </table>
+    </div>
+  </div>
+
+  <!-- JAVASCRIPT PART -->
+  <script>
+
+    /* SEARCH FUNCTION */
+    document.querySelector(".search-box input").addEventListener("keyup", function () {
+      let filter = this.value.toLowerCase();
+      let rows = document.querySelectorAll(".table-card table tr");
+
+      rows.forEach((row, index) => {
+        if (index === 0) return;
+        let text = row.innerText.toLowerCase();
+        row.style.display = text.includes(filter) ? "" : "none";
+      });
+    });
+
+    /* DELETE ROW */
+    document.querySelectorAll(".btn-delete").forEach(btn => {
+      btn.addEventListener("click", function () {
+        if (confirm("Are you sure you want to delete this item?")) {
+          this.closest("tr").remove();
+        }
+      });
+    });
+
+    /* EDIT ROW */
+    document.querySelectorAll(".btn-edit").forEach(btn => {
+      btn.addEventListener("click", function () {
+        let row = this.closest("tr");
+        let name = row.children[1];
+        let price = row.children[2];
+
+        let newName = prompt("Enter new name:", name.innerText);
+        let newPrice = prompt("Enter new price:", price.innerText);
+
+        if (newName !== null && newName !== "") name.innerText = newName;
+        if (newPrice !== null && newPrice !== "") price.innerText = newPrice;
+      });
+    });
+
+    /* ROW CLICK HIGHLIGHT */
+    document.querySelectorAll("table tr").forEach(row => {
+      row.addEventListener("click", function () {
+        this.style.backgroundColor = "#dfe6e9";
+        setTimeout(() => {
+          this.style.backgroundColor = "";
+        }, 300);
+      });
+    });
+
+    /* WELCOME MESSAGE */
+    window.onload = () => {
+      setTimeout(() => {
+        alert("Welcome Admin! Dashboard Loaded Successfully.");
+      }, 500);
+    };
+
+  </script>
+
+</body>
+
+</html>

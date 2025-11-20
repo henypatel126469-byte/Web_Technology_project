@@ -1,0 +1,29 @@
+// Validate Login Function
+function validateLogin() {
+  // Get values from the form
+  const username = document.getElementById("username").value.trim();
+  const password = document.getElementById("password").value.trim();
+  const errorMessage = document.getElementById("errorMessage");
+
+  // Dummy login check (replace this later with real validation)
+  if (username === "admin" && password === "1234") {
+    alert("Login successful! Welcome to Gaming Store 🎮");
+    errorMessage.style.display = "none";
+    return true;
+  } else {
+    errorMessage.style.display = "block";
+    return false;
+  }
+}
+
+// Add click event to "Buy Now" buttons
+document.addEventListener("DOMContentLoaded", function() {
+  const buyButtons = document.querySelectorAll(".btn-success");
+  
+  buyButtons.forEach(button => {
+    button.addEventListener("click", function() {
+      const gameName = this.closest(".card-body").querySelector(".card-title").textContent;
+      alert(`✅ You selected to buy: ${gameName}`);
+    });
+  });
+});

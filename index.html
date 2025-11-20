@@ -1,0 +1,856 @@
+<!DOCTYPE html>
+
+
+<head>
+
+    <title>Gaming Store</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <style>
+        body.dark-mode {
+            background-color: #111 !important;
+            color: #eee !important;
+        }
+
+        .card.dark-mode {
+            background-color: #222 !important;
+            color: white !important;
+        }
+
+        .navbar.dark-mode {
+            background-color: #000 !important;
+        }
+
+        .nav-link.dark-mode {
+            color: #ccc !important;
+        }
+
+        .footer-content.dark-mode {
+            background-color: #000 !important;
+            color: #ccc !important;
+        }
+    </style>
+
+</head>
+
+<body>
+    <nav class="navbar navbar-expand-lg bg-dark navbar-dark">
+        <a class="navbar-brand" href="/Users/Heny/Documents/WT project/index.html">
+            <img src="/Users/Heny/Documents/WT project/images/Gaming_Store_Logo-removebg-preview.png"
+                alt="Gaming Store"
+                       style="height: 100px; width: auto">
+        </a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+            <ul class="navbar-nav ms-auto">
+                
+
+                <li class="nav-item">
+                    <a class="nav-link active" aria-current="page"
+                        href="file:///C:/Users/Heny/Documents/WT%20project/index.html">Home</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="C:\Users\Heny\Documents\WT project\ALL pages\store.html">Store</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="C:\Users\Heny\Documents\WT project\ALL pages\about.html">About</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link"
+                        href="c:\Users\Heny\Documents\WT project\ALL pages\contact_page.html">Contact</a>
+
+
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="C:\Users\Heny\Documents\WT project\ALL pages\loginpage.html">Login</a>
+                </li>
+                <li class="nav-item">
+                    <button id="darkModeBtn" class="btn btn-warning ms-3">Dark Mode</button>
+                </li>
+            </ul>
+        </div>
+    </nav>
+
+    <div class="modal fade" id="loginModal" tabindex="-1" aria-labelledby="loginModalLabel" aria-hidden="true">
+        <div class="modal-dialog">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title" id="loginModalLabel">Login</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <form id="loginForm" onsubmit="return validateLogin()">
+                        <div class="mb-3">
+                            <label for="username" class="form-label" style="color: black;">Username</label>
+                            <input type="text" class="form-control" id="username" required>
+                        </div>
+                        <div class="mb-3">
+                            <label for="password" class="form-label" style="color: black;">Password</label>
+                            <input type="password" class="form-control" id="password" required>
+                        </div>
+                        <button type="submit" class="btn btn-primary">Login</button>
+                    </form>
+                    <div id="errorMessage" class="text-danger mt-3" style="display:none;">Invalid username or password.
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="sub-nav">
+        <ul class="sub-links">
+            <li><a href="C:\Users\Heny\Documents\WT project\ALL pages\YourGames.html">Your Games</a></li>
+            <li><a href="C:\Users\Heny\Documents\WT project\ALL pages\categories.html">Categories</a></li>
+            <li><a href="C:\Users\Heny\Documents\WT project\ALL pages\Pointshop.html">Points Shop</a></li>
+            <li><a href="C:\Users\Heny\Documents\WT project\ALL pages\news.html">News</a></li>
+            <li><a href="C:\Users\Heny\Documents\WT project\ALL pages\Labs.html">Labs</a></li>
+            <li><a href="C:\Users\Heny\Documents\WT project\ALL pages\Acheivement Page.html">GiftCard</a></li>  
+
+        </ul>
+        <div class="search-bar">
+            <input type="text" placeholder="search">
+            
+                <img src="C:\Users\Heny\Documents\WT project\images\search button.png" alt="Search">
+            
+        </div>
+    </div>
+
+    <div class="featereandrecc">
+        <h5>Featured & Recommended</h5>
+    </div>
+
+    <div id="carouselExampleIndicators" class="carousel slide" data-bs-ride="carousel">
+        <div class="carousel-inner">
+            <div class="carousel-item active">
+                <img src="https://imgs.search.brave.com/PeK7lhGVdYdhyXYyIk5HnlTWhkhf_ENx2CMDVQkYsO4/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly93YWxs/cGFwZXJjYXZlLmNv/bS93cC93cDMyODI4/NjYuanBn"
+                    class="d-block w-100" alt="Slide 1">
+            </div>
+            <div class="carousel-item">
+                <img src="https://imgs.search.brave.com/_Xn3wVY8EUrvevZfq4-3r8xG7BYmQa75UiyEjpCOxGs/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9pbWcu/Z2FtZTguY28vMzk1/MjkxMy9iODM1YmZk/NDA4OTA0NzM4Nzdh/Y2ZiM2E3YzAyNzA1/Yy5wbmcvb3JpZ2lu/YWw"
+                    class="d-block w-100" alt="Slide 2">
+            </div>
+            <div class="carousel-item">
+                <img src="https://imgs.search.brave.com/BfbDApkH7JHI-BT-7T7QFt19OeU3dVkx91r-S4fu5qw/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9zdGF0/aWMwMS5ueXQuY29t/L2F0aGxldGljL3Vw/bG9hZHMvd3AvMjAy/NC8wOS8yNjA5Mzc1/OC9mYzI1c29uLXNj/YWxlZC5qcGc"
+                    class="d-block w-100" alt="Slide 3">
+            </div>
+        </div>
+        <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleIndicators"
+            data-bs-slide="prev">
+            <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Previous</span>
+        </button>
+        <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleIndicators"
+            data-bs-slide="next">
+            <span class="carousel-control-next-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Next</span>
+        </button>
+    </div>
+
+    <div class="newslide">
+        <h5 class="browsebycat">Browse by Category</h5>
+
+        <!-- New Carousel -->
+        <div id="categoryCarouselNew" class="carousel slide mt-4" data-bs-ride="carousel">
+            <div class="carousel-inner">
+
+                
+                <!-- First Carousel Item -->
+                <div class="carousel-item active">
+                    <div class="d-flex justify-content-center">
+                        <div class="card"
+                            style="width: 250px; height: 300px; border: none; text-align: center; background-color: #34495e; color: white;">
+                            <img src="C:\Users\Heny\Documents\WT project\images\caurosel 1" alt="Strategy"
+                                class="img-fluid">
+                            <h5 class="card-title mt-2">Strategy</h5>
+                        </div>
+                        <div class="card"
+                            style="width: 250px; height: 300px; border: none; text-align: center; background-color: #34495e; color: white;">
+                            <img src="C:\Users\Heny\Documents\WT project\images\caurosel 2" alt="VR Titles"
+                                class="img-fluid">
+                            <h5 class="card-title mt-2">VR Titles</h5>
+                        </div>
+                        <div class="card"
+                            style="width: 250px; height: 300px; border: none; text-align: center; background-color: #34495e; color: white;">
+                            <img src="C:\Users\Heny\Documents\WT project\images\caurosel 3" alt="Cooperative"
+                                class="img-fluid">
+                            <h5 class="card-title mt-2">Cooperative</h5>
+                        </div>
+                        <div class="card"
+                            style="width: 250px; height: 300px; border: none; text-align: center; background-color: #34495e; color: white;">
+                            <img src="C:\Users\Heny\Documents\WT project\images\caurosel 4" alt="Racing"
+                                class="img-fluid">
+                            <h5 class="card-title mt-2">Racing</h5>
+                        </div>
+                    </div>
+                </div>
+                <!-- Second Carousel Item -->
+                <div class="carousel-item">
+                    <div class="d-flex justify-content-center">
+                        <div class="card"
+                            style="width: 250px; height: 300px; border: none; text-align: center; background-color: #34495e; color: white;">
+                            <img src="C:\Users\Heny\Documents\WT project\images\caurosel 5" alt="Action"
+                                class="img-fluid">
+                            <h5 class="card-title mt-2">Action</h5>
+                        </div>
+                        <div class="card"
+                            style="width: 250px; height: 300px; border: none; text-align: center; background-color: #34495e; color: white;">
+                            <img src="C:\Users\Heny\Documents\WT project\images\caurosel 6" alt="Adventure"
+                                class="img-fluid">
+                            <h5 class="card-title mt-2">Adventure</h5>
+                        </div>
+                        <div class="card"
+                            style="width: 250px; height: 300px; border: none; text-align: center; background-color: #34495e; color: white;">
+                            <img src="C:\Users\Heny\Documents\WT project\images\caurosel 7" alt="Horror"
+                                class="img-fluid">
+                            <h5 class="card-title mt-2">Horror</h5>
+                        </div>
+                        <div class="card"
+                            style="width: 250px; height: 300px; border: none; text-align: center; background-color: #34495e; color: white;">
+                            <img src="C:\Users\Heny\Documents\WT project\images\caurosel 8" alt="casual"
+                                class="img-fluid">
+                            <h5 class="card-title mt-2">Casual</h5>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Carousel Controls -->
+            <button class="carousel-control-prev" type="button" data-bs-target="#categoryCarouselNew"
+                data-bs-slide="prev">
+                <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                <span class="visually-hidden">Previous</span>
+            </button>
+            <button class="carousel-control-next" type="button" data-bs-target="#categoryCarouselNew"
+                data-bs-slide="next">
+                <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                <span class="visually-hidden">Next</span>
+            </button>
+        </div>
+    </div>
+
+
+    <div class="availablegames">
+        <h3 class="availablegames-text">Available Games</h3>
+        <div class="row justify-content-center">
+            <!-- Game 1: Fortnite -->
+            <div class="col-md-3 game-card">
+                <div class="card">
+                    <img src="C:\Users\Heny\Documents\WT project\images\fornite" class="card-img-top" alt="Fortnite">
+                    <div class="card-body">
+                        <h5 class="card-title">Fortnite (Epic Games)</h5>
+                        <p class="original-price">₹3,299</p>
+                        <p class="discount">Now: ₹2,499</p>
+                        <div class="popover">
+                            <strong>Game Type:</strong> Battle Royale<br>
+                            <strong>Description:</strong> A free-to-play battle royale game where players fight for
+                            survival on a shrinking island.<br>
+                            <strong>System Requirements:</strong><br>
+                            <strong>Minimum:</strong><br>
+                            - OS: Windows 7/8/10<br>
+                            - Processor: Intel Core i3-3225 3.3 GHz<br>
+                            - Memory: 4 GB RAM<br>
+                            - Graphics: Intel HD 4000<br>
+                            <strong>Recommended:</strong><br>
+                            - OS: Windows 10<br>
+                            - Processor: Intel Core i5-7300U<br>
+                            - Memory: 8 GB RAM<br>
+                            - Graphics: NVIDIA GTX 960 or AMD R9 280<br>
+                        </div>
+                        <button class="btn btn-success">Buy Now</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Game 2: Valorant -->
+            <div class="col-md-3 game-card">
+                <div class="card">
+                    <img src="C:\Users\Heny\Documents\WT project\images\valorant" class="card-img-top" alt="Valorant">
+                    <div class="card-body">
+                        <h5 class="card-title">Valorant (Riot Games)</h5>
+                        <p class="original-price">₹2,499</p>
+                        <p class="discount">Now: ₹1,999</p>
+                        <div class="popover">
+                            <strong>Game Type:</strong> Tactical Shooter<br>
+                            <strong>Description:</strong> Valorant is a team-based first-person shooter where precision
+                            and strategy matter.<br>
+                            <strong>System Requirements:</strong><br>
+                            <strong>Minimum:</strong><br>
+                            - OS: Windows 7/8/10<br>
+                            - Processor: Intel Core 2 Duo E8400<br>
+                            - Memory: 4 GB RAM<br>
+                            - Graphics: Intel HD 3000<br>
+                            <strong>Recommended:</strong><br>
+                            - OS: Windows 10<br>
+                            - Processor: Intel i3-4150<br>
+                            - Memory: 8 GB RAM<br>
+                            - Graphics: NVIDIA GTX 1050 Ti or AMD R7 370<br>
+                        </div>
+                        <button class="btn btn-success">Buy Now</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Game 3: Grand Theft Auto V -->
+
+            <div class="col-md-3 game-card">
+                <div class="card">
+                    <img src="C:\Users\Heny\Documents\WT project\images\GTA V THEFT" class="card-img-top" alt="GTA V">
+                    <div class="card-body">
+                        <h5 class="card-title">Grand Theft Auto V (Rockstar Games)</h5>
+                        <p class="original-price">₹3,499</p>
+                        <p class="discount">Now: ₹2,999</p>
+                        <div class="popover">
+                            <strong>Game Type:</strong> Action-Adventure<br>
+                            <strong>Description:</strong> Experience the sprawling, sun-soaked metropolis of Los Santos
+                            in the latest GTA installment.<br>
+                            <strong>System Requirements:</strong><br>
+                            <strong>Minimum:</strong><br>
+                            - OS: Windows 7/8/10<br>
+                            - Processor: Intel Core 2 Quad Q6600<br>
+                            - Memory: 4 GB RAM<br>
+                            - Graphics: NVIDIA 9800 GT<br>
+                            <strong>Recommended:</strong><br>
+                            - OS: Windows 10<br>
+                            - Processor: Intel Core i5 3470<br>
+                            - Memory: 8 GB RAM<br>
+                            - Graphics: NVIDIA GTX 660<br>
+                        </div>
+                        <button class="btn btn-success">Buy Now</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Game 4: League of Legends -->
+            <div class="col-md-3 game-card">
+                <div class="card">
+                    <img src="C:\Users\Heny\Documents\WT project\images\APEX LEGEND" class="card-img-top"
+                        alt="League of Legends">
+                    <div class="card-body">
+                        <h5 class="card-title">League of Legends (Riot Games)</h5>
+                        <p class="original-price">₹1,499</p>
+                        <p class="discount">Now: ₹999</p>
+                        <div class="popover">
+                            <strong>Game Type:</strong> MOBA<br>
+                            <strong>Description:</strong> A team-based strategy game where two teams of five powerful
+                            champions face off to destroy the other's base.<br>
+                            <strong>System Requirements:</strong><br>
+                            <strong>Minimum:</strong><br>
+                            - OS: Windows 7/8/10<br>
+                            - Processor: Intel Pentium 4 3.0GHz<br>
+                            - Memory: 2 GB RAM<br>
+                            - Graphics: Intel HD 3000<br>
+                            <strong>Recommended:</strong><br>
+                            - OS: Windows 10<br>
+                            - Processor: Intel Core i3-530<br>
+                            - Memory: 4 GB RAM<br>
+                            - Graphics: NVIDIA GTX 560 or AMD Radeon HD 6870<br>
+                        </div>
+                        <button class="btn btn-success">Buy Now</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Game 5: Minecraft -->
+            <div class="col-md-3 game-card">
+                <div class="card">
+                    <img src="c:\Users\Heny\Documents\WT project\images\MINECRAFT" class="card-img-top" alt="Minecraft">
+                    <div class="card-body">
+                        <h5 class="card-title">Minecraft (Mojang)</h5>
+                        <p class="original-price">₹1,899</p>
+                        <p class="discount">Now: ₹1,499</p>
+                        <div class="popover">
+                            <strong>Game Type:</strong> Sandbox<br>
+                            <strong>Description:</strong> Minecraft allows players to build with a variety of blocks in
+                            a 3D procedurally generated world.<br>
+                            <strong>System Requirements:</strong><br>
+                            <strong>Minimum:</strong><br>
+                            - OS: Windows 7/8/10<br>
+                            - Processor: Intel Core i3-3210<br>
+                            - Memory: 4 GB RAM<br>
+                            - Graphics: Intel HD Graphics 4000<br>
+                            <strong>Recommended:</strong><br>
+                            - OS: Windows 10<br>
+                            - Processor: Intel Core i5-4690<br>
+                            - Memory: 8 GB RAM<br>
+                            - Graphics: NVIDIA GTX 960 or AMD R9 280<br>
+                        </div>
+                        <button class="btn btn-success">Buy Now</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Game 6: It Takes Two -->
+            <div class="col-md-3 game-card">
+                <div class="card">
+                    <img src="C:\Users\Heny\Documents\WT project\images\it takes 2.jpg" class="card-img-top"
+                        alt="It Takes Two">
+                    <div class="card-body">
+                        <h5 class="card-title">It Takes Two (Hazelight Studios)</h5>
+                        <p class="original-price">₹3,499</p>
+                        <p class="discount">Now: ₹2,799</p>
+                        <div class="popover">
+                            <strong>Game Type:</strong> Co-op Adventure<br>
+                            <strong>Description:</strong> An action-adventure platformer that focuses on unique co-op
+                            gameplay mechanics.<br>
+                            <strong>System Requirements:</strong><br>
+                            <strong>Minimum:</strong><br>
+                            - OS: Windows 8.1/10<br>
+                            - Processor: Intel Core i3-2100T<br>
+                            - Memory: 8 GB RAM<br>
+                            - Graphics: NVIDIA GeForce GTX 660<br>
+                            <strong>Recommended:</strong><br>
+                            - OS: Windows 10<br>
+                            - Processor: Intel Core i5-3570K<br>
+                            - Memory: 16 GB RAM<br>
+                            - Graphics: NVIDIA GTX 980 or AMD R9 290X<br>
+                        </div>
+                        <button class="btn btn-success">Buy Now</button>
+                    </div>
+                </div>
+            </div>
+            <!-- Game 7: The Witcher 3 -->
+            <div class="col-md-3 game-card">
+                <div class="card">
+                    <img src="C:\Users\Heny\Documents\WT project\images\wutcher 3" class="card-img-top"
+                        alt="The Witcher 3">
+                    <div class="card-body">
+                        <h5 class="card-title">The Witcher 3: Wild Hunt (CD Projekt Red)</h5>
+                        <p class="original-price">₹2,999</p>
+                        <p class="discount">Now: ₹2,499</p>
+                        <div class="popover">
+                            <strong>Game Type:</strong> Action RPG<br>
+                            <strong>Description:</strong> A story-driven open-world RPG set in a fantasy universe full
+                            of meaningful choices and impactful consequences.<br>
+                            <strong>System Requirements:</strong><br>
+                            <strong>Minimum:</strong><br>
+                            - OS: Windows 7/8/10<br>
+                            - Processor: Intel Core i5-2500K<br>
+                            - Memory: 6 GB RAM<br>
+                            - Graphics: NVIDIA GTX 660<br>
+                            <strong>Recommended:</strong><br>
+                            - OS: Windows 10<br>
+                            - Processor: Intel Core i7-3770<br>
+                            - Memory: 8 GB RAM<br>
+                            - Graphics: NVIDIA GTX 770 or AMD R9 290<br>
+                        </div>
+                        <button class="btn btn-success">Buy Now</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Game 8: Resident Evil 4 -->
+            <div class="col-md-3 game-card">
+                <div class="card">
+                    <img src="C:\Users\Heny\Documents\WT project\images\Resident evil" class="card-img-top"
+                        alt="Resident Evil 4">
+                    <div class="card-body">
+                        <h5 class="card-title">Resident Evil 4 (Capcom)</h5>
+                        <p class="original-price">₹3,999</p>
+                        <p class="discount">Now: ₹3,499</p>
+                        <div class="popover">
+                            <strong>Game Type:</strong> Survival Horror<br>
+                            <strong>Description:</strong> A remake of the original classic, "Resident Evil 4" brings
+                            back the iconic survival horror with modern visuals and mechanics.<br>
+                            <strong>System Requirements:</strong><br>
+                            <strong>Minimum:</strong><br>
+                            - OS: Windows 10<br>
+                            - Processor: Intel Core i5-7500<br>
+                            - Memory: 8 GB RAM<br>
+                            - Graphics: NVIDIA GTX 1050 Ti<br>
+                            <strong>Recommended:</strong><br>
+                            - OS: Windows 10<br>
+                            - Processor: Intel Core i7-8700<br>
+                            - Memory: 16 GB RAM<br>
+                            - Graphics: NVIDIA RTX 2060 or AMD RX 5700<br>
+                        </div>
+                        <button class="btn btn-success">Buy Now</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Game 9: Disco Elysium -->
+            <div class="col-md-3 game-card">
+                <div class="card">
+                    <img src="C:\Users\Heny\Documents\WT project\images\Disco Elysium" class="card-img-top"
+                        alt="Disco Elysium">
+                    <div class="card-body">
+                        <h5 class="card-title">Disco Elysium (ZA/UM)</h5>
+                        <p class="original-price">₹2,499</p>
+                        <p class="discount">Now: ₹1,999</p>
+                        <div class="popover">
+                            <strong>Game Type:</strong> RPG<br>
+                            <strong>Description:</strong> A unique RPG experience where players investigate a murder
+                            mystery in a unique, open-ended narrative.<br>
+                            <strong>System Requirements:</strong><br>
+                            <strong>Minimum:</strong><br>
+                            - OS: Windows 7/8/10<br>
+                            - Processor: Intel Core 2 Duo<br>
+                            - Memory: 2 GB RAM<br>
+                            - Graphics: NVIDIA GeForce 8600 GT<br>
+                            <strong>Recommended:</strong><br>
+                            - OS: Windows 10<br>
+                            - Processor: Intel Core i7-6700<br>
+                            - Memory: 8 GB RAM<br>
+                            - Graphics: NVIDIA GTX 1060<br>
+                        </div>
+                        <button class="btn btn-success">Buy Now</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Game 10: Talos Principle 2 -->
+            <div class="col-md-3 game-card">
+                <div class="card">
+                    <img src="C:\Users\Heny\Documents\WT project\images\Talos Principle" class="card-img-top"
+                        alt="Talos Principle 2">
+                    <div class="card-body">
+                        <h5 class="card-title">Talos Principle 2 (Croteam)</h5>
+                        <p class="original-price">₹3,999</p>
+                        <p class="discount">Now: ₹3,299</p>
+                        <div class="popover">
+                            <strong>Game Type:</strong> Puzzle<br>
+                            <strong>Description:</strong> A first-person puzzle game that explores philosophical
+                            questions through a series of complex puzzles.<br>
+                            <strong>System Requirements:</strong><br>
+                            <strong>Minimum:</strong><br>
+                            - OS: Windows 7/8/10<br>
+                            - Processor: Intel Core i3<br>
+                            - Memory: 4 GB RAM<br>
+                            - Graphics: NVIDIA GeForce GTX 650<br>
+                            <strong>Recommended:</strong><br>
+                            - OS: Windows 10<br>
+                            - Processor: Intel Core i7<br>
+                            - Memory: 8 GB RAM<br>
+                            - Graphics: NVIDIA GeForce GTX 970<br>
+                        </div>
+                        <button class="btn btn-success">Buy Now</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Game 11: Helldivers 2 -->
+            <div class="col-md-3 game-card">
+                <div class="card">
+                    <img src="C:\Users\Heny\Documents\WT project\images\Helldivers2.jpeg" class="card-img-top"
+                        alt="Helldivers 2">
+                    <div class="card-body">
+                        <h5 class="card-title">Helldivers 2 (Arrowhead Game Studios)</h5>
+                        <p class="original-price">₹2,999</p>
+                        <p class="discount">Now: ₹2,499</p>
+                        <div class="popover">
+                            <strong>Game Type:</strong> Shooter<br>
+                            <strong>Description:</strong> A co-op tactical shooter where players must work together to
+                            protect the galaxy in high-octane battles.<br>
+                            <strong>System Requirements:</strong><br>
+                            <strong>Minimum:</strong><br>
+                            - OS: Windows 10<br>
+                            - Processor: Intel Core i5<br>
+                            - Memory: 8 GB RAM<br>
+                            - Graphics: NVIDIA GeForce GTX 660<br>
+                            <strong>Recommended:</strong><br>
+                            - OS: Windows 10<br>
+                            - Processor: Intel Core i7<br>
+                            - Memory: 16 GB RAM<br>
+                            - Graphics: NVIDIA GTX 1070<br>
+                        </div>
+                        <button class="btn btn-success">Buy Now</button>
+                    </div>
+                </div>
+            </div>
+            <!-- Game 12: Stardew Valley -->
+            <div class="col-md-3 game-card">
+                <div class="card">
+                    <img src="C:\Users\Heny\Documents\WT project\images\stardew valley">
+                    <div class="card-body">
+                        <h5 class="card-title">Stardew Valley (ConcernedApe)</h5>
+                        <p class="original-price">₹1,499</p>
+                        <p class="discount">Now: ₹999</p>
+                        <div class="popover">
+                            <strong>Game Type:</strong> Simulation RPG<br>
+                            <strong>Description:</strong> Stardew Valley is a farming simulation game where players
+                            manage and grow their farm in a small village.<br>
+                            <strong>System Requirements:</strong><br>
+                            <strong>Minimum:</strong><br>
+                            - OS: Windows 7/8/10<br>
+                            - Processor: Intel Core 2 Duo<br>
+                            - Memory: 2 GB RAM<br>
+                            - Graphics: Intel HD 3000<br>
+                            <strong>Recommended:</strong><br>
+                            - OS: Windows 10<br>
+                            - Processor: Intel Core i5<br>
+                            - Memory: 4 GB RAM<br>
+                            - Graphics: NVIDIA GeForce GTX 660<br>
+                        </div>
+                        <button class="btn btn-success">Buy Now</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Game 13: Balatro -->
+            <div class="col-md-3 game-card">
+                <div class="card">
+                    <img src="C:\Users\Heny\Documents\WT project\images\balatro" class="card-img-top" alt="Balatro">
+                    <div class="card-body">
+                        <h5 class="card-title">Balatro (Developer unknown)</h5>
+                        <p class="original-price">₹2,499</p>
+                        <p class="discount">Now: ₹1,999</p>
+                        <div class="popover">
+                            <strong>Game Type:</strong> Puzzle/Platformer<br>
+                            <strong>Description:</strong> A new indie puzzle platformer with unique mechanics and a
+                            mysterious story.<br>
+                            <strong>System Requirements:</strong><br>
+                            <strong>Minimum:</strong><br>
+                            - OS: Windows 10<br>
+                            - Processor: Intel Core i3<br>
+                            - Memory: 4 GB RAM<br>
+                            - Graphics: Intel HD Graphics 5000<br>
+                            <strong>Recommended:</strong><br>
+                            - OS: Windows 10<br>
+                            - Processor: Intel Core i5<br>
+                            - Memory: 8 GB RAM<br>
+                            - Graphics: NVIDIA GTX 760<br>
+                        </div>
+                        <button class="btn btn-success">Buy Now</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Game 14: Call of Duty: Modern Warfare II/Warzone 2.0 -->
+            <div class="col-md-3 game-card">
+                <div class="card">
+                    <img src="C:\Users\Heny\Documents\WT project\images\call of duty" class="card-img-top"
+                        alt="Call of Duty: Modern Warfare II">
+                    <div class="card-body">
+                        <h5 class="card-title">Call of Duty: Modern Warfare II/Warzone 2.0 (Activision)</h5>
+                        <p class="original-price">₹4,299</p>
+                        <p class="discount">Now: ₹3,799</p>
+                        <div class="popover">
+                            <strong>Game Type:</strong> FPS<br>
+                            <strong>Description:</strong> A continuation of the iconic Modern Warfare series, featuring
+                            tactical warfare and battle royale modes.<br>
+                            <strong>System Requirements:</strong><br>
+                            <strong>Minimum:</strong><br>
+                            - OS: Windows 10<br>
+                            - Processor: Intel Core i3<br>
+                            - Memory: 8 GB RAM<br>
+                            - Graphics: NVIDIA GTX 960<br>
+                            <strong>Recommended:</strong><br>
+                            - OS: Windows 10<br>
+                            - Processor: Intel Core i7<br>
+                            - Memory: 12 GB RAM<br>
+                            - Graphics: NVIDIA GTX 1660 Ti<br>
+                        </div>
+                        <button class="btn btn-success">Buy Now</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Game 15: The Sims 4 -->
+            <div class="col-md-3 game-card">
+                <div class="card">
+                    <img src="C:\Users\Heny\Documents\WT project\images\the sims 4" class="card-img-top"
+                        alt="The Sims 4">
+                    <div class="card-body">
+                        <h5 class="card-title">The Sims 4 (Electronic Arts)</h5>
+                        <p class="original-price">₹3,299</p>
+                        <p class="discount">Now: ₹2,499</p>
+                        <div class="popover">
+                            <strong>Game Type:</strong> Simulation<br>
+                            <strong>Description:</strong> Create and control people in a virtual world with no rules in
+                            "The Sims 4".<br>
+                            <strong>System Requirements:</strong><br>
+                            <strong>Minimum:</strong><br>
+                            - OS: Windows 7/8/10<br>
+                            - Processor: Intel Core 2 Duo<br>
+                            - Memory: 4 GB RAM<br>
+                            - Graphics: NVIDIA GeForce 6600<br>
+                            <strong>Recommended:</strong><br>
+                            - OS: Windows 10<br>
+                            - Processor: Intel Core i5<br>
+                            - Memory: 8 GB RAM<br>
+                            - Graphics: NVIDIA GTX 650<br>
+                        </div>
+                        <button class="btn btn-success">Buy Now</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Game 16: Roblox -->
+            <div class="col-md-3 game-card">
+                <div class="card">
+                    <img src="C:\Users\Heny\Documents\WT project\images\Roblox" class="card-img-top" alt="Roblox">
+                    <div class="card-body">
+                        <h5 class="card-title">Roblox (Roblox Corporation)</h5>
+                        <p class="original-price">₹1,799</p>
+                        <p class="discount">Now: ₹1,299</p>
+                        <div class="popover">
+                            <strong>Game Type:</strong> Sandbox/Simulation<br>
+                            <strong>Description:</strong> Roblox allows players to create their own games and play a
+                            wide variety of unique experiences.<br>
+                            <strong>System Requirements:</strong><br>
+                            <strong>Minimum:</strong><br>
+                            - OS: Windows 7/8/10<br>
+                            - Processor: Intel Pentium 4<br>
+                            - Memory: 4 GB RAM<br>
+                            - Graphics: Integrated Graphics<br>
+                            <strong>Recommended:</strong><br>
+                            - OS: Windows 10<br>
+                            - Processor: Intel Core i5<br>
+                            - Memory: 8 GB RAM<br>
+                            - Graphics: NVIDIA GTX 650<br>
+                        </div>
+
+                        <button class="btn btn-success">Buy Now</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="offer-card">
+                    <img src="C:\Users\Heny\Documents\WT project\images\detroit" alt="Offer Image" class="img-fluid">
+                    <div class="offer-info">
+                        <h5>Detroit: Become Human</h5>
+                        <p>Midweek Deal</p>
+                        <div class="discount">-70%</div>
+                        <div class="price"><del>₹ 2,398</del> ₹ 719</div>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="offer-card">
+                    <img src="C:\Users\Heny\Documents\WT project\images\sword art online" alt="Offer Image"
+                        class="img-fluid">
+                    <div class="offer-info">
+                        <h5>Sword Art Online</h5>
+                        <p>Now Available</p>
+                        <div class="price">₹ 3,499</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="row mt-3">
+            <div class="col-md-4">
+                <div class="offer-card">
+                    <img src="C:\Users\Heny\Documents\WT project\images\Aerospace" alt="Offer Image" class="img-fluid">
+                    <div class="offer-info">
+                        <h5>Aerosoft Publisher Sale</h5>
+                        <p>Up to 90% Off</p>
+                        <div class="discount">Up to -90%</div>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="offer-card">
+                    <img src="C:\Users\Heny\Documents\WT project\images\silent hill2" alt="Offer Image"
+                        class="img-fluid">
+                    <div class="offer-info">
+                        <h5>Silent Hill 2</h5>
+                        <p>Now Available</p>
+                        <div class="price">₹ 2,800</div>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="offer-card">
+                    <img src="C:\Users\Heny\Documents\WT project\images\wingspan.png" alt="Offer Image"
+                        class="img-fluid">
+                    <div class="offer-info">
+                        <h5>Wingspan Midweek Deal</h5>
+                        <div class="discount">-60%</div>
+                        <div class="price"><del>₹ 899</del> ₹ 359</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+
+    <footer>
+        <div class="footer-content container">
+            <ul>
+                <li><a href="#">About Valve</a></li>
+                <li><a href="#">Jobs</a></li>
+                <li><a href="#">Storeworks</a></li>
+                <li><a href="#">Support</a></li>
+                <li><a href="#">Gift Cards</a></li>
+            </ul>
+            <p>&copy; 2023 Valve Corporation. All rights reserved.</p>
+        </div>
+    </footer>
+
+
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script>
+       
+        window.onload = function () {
+            console.log("Welcome to Gaming Store 🎮👋");
+        };
+
+        
+        document.querySelectorAll('.nav-link').forEach(link => {
+            link.addEventListener('mouseover', () => {
+                link.style.color = "#00ffcc";
+            });
+            link.addEventListener('mouseout', () => {
+                link.style.color = "";
+            });
+        });
+
+        const searchBtn = document.querySelector(".search-bar button");
+        searchBtn.addEventListener("click", function () {
+            alert("🔎 Search feature coming soon!");
+        });
+
+     
+        document.querySelectorAll(".btn-success").forEach(btn => {
+            btn.addEventListener("click", function () {
+                alert("✅ Added to cart!");
+            });
+        });
+
+    </script>
+    <script>
+       
+        const darkBtn = document.getElementById("darkModeBtn");
+
+        darkBtn.addEventListener("click", () => {
+            document.body.classList.toggle("dark-mode");
+
+           
+            document.querySelector("nav").classList.toggle("dark-mode");
+
+      
+            document.querySelectorAll(".card").forEach(card => {
+                card.classList.toggle("dark-mode");
+            });
+
+       
+            document.querySelectorAll(".nav-link").forEach(link => {
+                link.classList.toggle("dark-mode");
+            });
+
+            
+            const footer = document.querySelector("footer .footer-content");
+            if (footer) footer.classList.toggle("dark-mode");
+
+           
+            if (document.body.classList.contains("dark-mode")) {
+                darkBtn.textContent = "Light Mode";
+                darkBtn.classList.remove("btn-warning");
+                darkBtn.classList.add("btn-light");
+            } else {
+                darkBtn.textContent = "Dark Mode";
+                darkBtn.classList.remove("btn-light");
+                darkBtn.classList.add("btn-warning");
+            }
+        });
+    </script>
+
+
+</body>
+
+</html>

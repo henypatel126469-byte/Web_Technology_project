@@ -1,0 +1,333 @@
+/* Body Styles */
+body {
+    background: #1a2a3b; /* Background color for the body */
+    color: white; /* Default text color */
+    font-family: Arial, sans-serif; /* Font family */
+}
+
+/* Navbar Styles */
+.navbar {
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    height: 70px; /* Fix the height of the navbar */
+    margin-bottom: 0px; /* Space below the navbar */
+    background-color: #181e26; /* Navbar background color */
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1); /* Optional shadow */
+    font-family: "Motiva Sans","Twemoji","Moto Sans",Helvetica,sans-serif;
+    font-weight: bold;
+    text-transform: uppercase;
+
+}
+
+/* Navbar Toggler Icon */
+.navbar-toggler-icon::before {
+    content: ""; /* Add an icon before the toggler */
+    display: inline-block;
+    width: 22px; /* Width of the icon */
+    height: 2px; /* Height of the icon */
+    background-color: #ffffff; /* Color of the toggler icon */
+}
+
+/* Brand Image in Navbar */
+.navbar-brand img {
+    height: 100px; /* Larger height for the brand image */
+    width: auto; /* Maintain aspect ratio */
+    max-height: 800px; /* Constrain the maximum height */
+}
+
+/* Sub-navigation Styles */
+.sub-nav {
+    background-image: url('/steamcookingfest.png'); /* Replace with the actual path of your image */
+    background-size: fit;
+    background-position: center;
+    height: 450px; /* Adjust as needed */
+    display: flex;
+    align-items: top;
+    padding: 0;
+    margin: 0;
+}
+
+.sub-nav ul.sub-links li a {
+    color: white;
+    padding: 8px 12px;
+    text-decoration: none;
+}
+
+/* Adjust hover effect if needed */
+.sub-nav ul.sub-links li a:hover {
+    background-color: rgba(0, 0, 0, 0.7); 
+    /* // Slightly darker on hover */
+}
+
+/* Sub-links Styles */
+.sub-links {
+    list-style: none; /* Remove bullet points */
+    display: flex; /* Flexbox for layout */
+    gap: 0px; /* Space between links */
+    margin-left: 287px; /* Left margin */
+    margin-top: 20px; /* Top margin */
+    margin-right: 0px;
+}
+
+/* Link Styles in Sub-links */
+.sub-links li a {
+    color: white; /* Link color */
+    text-decoration: none; /* Remove underline */
+    font-size: 14px; /* Font size */
+    background-image: linear-gradient(to right, #4e729c,#21779e);
+}
+
+/* Search Bar Styles */
+.search-bar {
+    display: flex; /* Flexbox for layout */
+    align-items: top; /* Center items vertically */
+    /* background-color: #21779e; Background color of search bar */
+    padding: 5px; /* Padding inside search bar */
+    border-radius: 0px; /* Rounded corners */
+    margin-right: 250px; /* Right margin */
+    height: 32px;
+    margin-top: 17px;
+    padding-left: 80px;
+    background-image: linear-gradient(to right, #21779e,#223d80);
+}
+
+.sub-nav input::placeholder {
+    color: #0f1d26; /* Replace with your desired color */
+    opacity: 1; /* Ensure the color is fully visible */
+}
+
+/* Input Field in Search Bar */
+.search-bar input {
+    border: none; /* No border */
+    padding: 5px; /* Padding inside input */
+    background-color: #316282; /* Transparent background */
+    color: white; /* Text color */
+    height: 25px;
+    
+}
+
+/* Search Button Styles */
+.search-bar button {
+    background: none; /* No background */
+    border: none; /* No border */
+    cursor: pointer; /* Pointer cursor on hover */
+}
+
+/* Search Button Icon */
+.search-bar button img {
+    width: 20px; /* Icon width */
+    height: 20px; /* Icon height */
+    background-color: #569fcc;
+}
+
+.featereandrecc{
+    margin-left: 315px;
+    margin-top: 15px;
+    font-family: "Motiva Sans","Twemoji","Moto Sans",Helvetica,sans-serif;
+    font-weight: bold;
+    text-transform: uppercase;
+    font-size: x-small;    
+}
+
+/* Carousel Container Styles */
+.carousel-container {
+    padding: 20px; /* Padding around the carousel */
+}
+
+/* Carousel Images */
+.carousel-inner img {
+    width: 100%; /* Full width images */
+    height: 500px; /* Fixed height */
+    object-fit: contain; /* Ensures image fits without cropping */
+    background-color: black; /* Background color for empty spaces */
+}
+
+/* Carousel Styles */
+.carousel {
+    max-width: 888px; /* Maximum width */
+    margin: 0 auto; /* Center the carousel */
+    box-shadow: black;
+}
+
+/* Heading Styles */
+h2 {
+    margin-bottom: 20px; /* Space below the heading */
+    text-align: center; /* Center-aligned text */
+}
+
+/* Game Card Styles */
+.game-card .card {
+    background-color: #21779e; /* Background color of the card */
+    border: none; /* No border */
+    color: white; /* Text color */
+    margin: 15px; /* Margin around card */
+}
+
+/* Row Styles */
+.row {
+    margin-left: 0; /* Remove left margin */
+    margin-right: 0; /* Remove right margin */
+}
+
+/* Card Body Styles */
+.card-body {
+    display: flex; /* Flexbox for layout */
+    flex-direction: column; /* Stack items vertically */
+    justify-content: space-between; /* Space between items */
+}
+
+/* Popover Styles on Hover */
+.game-card:hover .popover {
+    transform: scale(1.05); /* Scale effect on hover */
+    display: block; /* Display popover */
+}
+
+/* Card Styles */
+.card {
+    width: 100%; /* Full width for cards */
+    height: 600px; /* Fixed height */
+}
+
+/* Card Image Styles */
+.card-img-top {
+    width: 100%; /* Full width for images */
+    height: 350px; /* Fixed height */
+    object-fit: cover; /* Cover image without distortion */
+    border-radius: 0.25rem 0.25rem 0 0; /* Rounded top corners */
+}
+
+/* Popover Styles */
+.popover {
+    color: #171a21; /* Text color */
+    background-color: #f0efeb; /* Background color */
+    border: 1px solid #ccc; /* Border */
+    padding: 10px; /* Padding inside popover */
+    border-radius: 5px; /* Rounded corners */
+    position: absolute; /* Positioning */
+    z-index: 000; /* Stack order */
+    display: none; /* Hidden by default */
+    max-width: 300px; /* Maximum width */
+    max-height: 200px; /* Maximum height */
+    overflow-y: auto; /* Scroll overflow */
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1); /* Shadow effect */
+}
+
+/* Offer Card Styles */
+.offer-card {
+    background-color: #1e2a38; /* Background color */
+    border-radius: 5px; /* Rounded corners */
+    padding: 15px; /* Padding */
+    color: white; /* Text color */
+    text-align: center; /* Center-align text */
+    margin-bottom: 20px; /* Space below card */
+}
+
+/* Offer Image Styles */
+.offer-card img {
+    max-height: 200px; /* Maximum height for images */
+    object-fit: cover; /* Cover image without distortion */
+    border-radius: 2px; /* Rounded corners */
+    margin-bottom: 10px; /* Space below image */
+}
+
+/* Offer Info Heading Styles */
+.offer-info h5 {
+    font-size: 1.2em; /* Font size */
+    margin-bottom: 10px; /* Space below */
+}
+
+/* Offer Info Paragraph Styles */
+.offer-info p {
+    margin-bottom: 5px; /* Space below */
+}
+
+/* Discount Styles */
+.discount {
+    color: #aee81a; /* Green color for discounts */
+    font-weight: bold; /* Bold text */
+}
+
+/* Price Styles */
+.price {
+    color: #ffffff; /* Price text color */
+}
+
+/* Original Price Styles */
+.price del {
+    color: #cccccc; /* Color for strikethrough price */
+}
+
+/* Footer Styles */
+footer {
+    background-color: #171a21; /* Footer background color */
+    color: #fff; /* Footer text color */
+    padding: 20px; /* Padding inside footer */
+    width: 100%; /* Width of footer */
+    box-sizing: border-box; /* Box sizing */
+    position: relative; /* Relative positioning */
+}
+
+/* Footer Content Styles */
+.footer-content {
+    width: 100%; /* Full width for footer content */
+    margin: 0; /* Remove margins */
+    padding: 0; /* Remove padding */
+    text-align: center; /* Center-align text */
+}
+
+/* Footer Links Styles */
+.footer-content ul {
+    list-style: none; /* Remove bullet points */
+    margin: 0; /* Remove margin */
+    padding: 0; /* Remove padding */
+    display: flex; /* Flexbox layout for links */
+    justify-content: center; /* Center-align links */
+    flex-wrap: wrap; /* Wrap items for smaller screens */
+}
+
+/* Footer List Item Styles */
+.footer-content li {
+    margin: 5px 20px; /* Space between items */
+}
+
+/* Footer Link Styles */
+.footer-content a {
+    color: #fff; /* Link color */
+    text-decoration: none; /* Remove underline */
+}
+
+/* Footer Link Hover Styles */
+.footer-content a:hover {
+    color: #ccc; /* Color on hover */
+}
+
+/* Footer Paragraph Styles */
+.footer-content p {
+    font-size: 14px; /* Font size */
+    margin-top: 20px; /* Space above */
+}
+
+/* Responsive Styles for Smaller Screens */
+@media (max-width: 768px) {
+    .footer-content ul {
+        flex-direction: column; /* Stack links vertically on smaller screens */
+        align-items: center; /* Center-align items */
+    }
+
+    .footer-content li {
+        margin: 10px 0; /* Space between items */
+    }
+}
+
+/* Discount Styles (Duplicate) */
+.discount {
+    color: #aee81a; /* Green color for discounts */
+    font-weight: bold; /* Bold text */
+}
+
+/* Original Price Styles (Duplicate) */
+.original-price {
+    text-decoration: line-through; /* Strikethrough for original price */
+    color: #cccccc; /* Color for original price */
+}

@@ -1,0 +1,292 @@
+/* Body Styles */
+body {
+    background: #1a2a3b;
+    color: white;
+    font-family: Arial, sans-serif;
+}
+
+
+/* Navbar Styles */
+.navbar {
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    height: 70px;
+    margin-bottom: 0;
+    background-color: #181e26;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    font-family: "Motiva Sans", "Twemoji", "Moto Sans", Helvetica, sans-serif;
+    font-weight: bold;
+    text-transform: uppercase;
+}
+
+/* Brand Image in Navbar */
+.navbar-brand img {
+    height: 100px;
+    width: auto;
+    max-height: 800px;
+}
+
+/* Sub-navigation Styles */
+.sub-nav {
+    background-image: url('/steamcookingfest.png');
+    background-size: cover;
+    background-position: center;
+    height: 80px;
+    display: flex;
+    align-items: top;
+    padding: 0;
+    margin: 0;
+}
+
+.sub-links {
+    list-style: none;
+    display: flex;
+    gap: 0;
+    margin-left: 287px;
+    margin-top: 20px;
+}
+
+.sub-links li a {
+    color: white;
+    text-decoration: none;
+    font-size: 14px;
+    background-image: linear-gradient(to right, #4e729c, #21779e);
+    padding: 8px 12px;
+}
+
+/* Search Bar Styles */
+.search-bar {
+    display: flex;
+    align-items: top;
+    padding: 5px;
+    height: 32px;
+    margin-right: 250px;
+    margin-top: 17px;
+    padding-left: 80px;
+    background-image: linear-gradient(to right, #21779e, #223d80);
+}
+
+.search-bar input {
+    border: none;
+    padding: 5px;
+    background-color: #316282;
+    color: white;
+    height: 25px;
+}
+
+.search-bar button img {
+    width: 20px;
+    height: 20px;
+    background-color: #569fcc;
+}
+
+.featereandrecc{
+    margin-left: 315px;
+    margin-top: 15px;
+    font-family: "Motiva Sans","Twemoji","Moto Sans",Helvetica,sans-serif;
+    font-weight: bold;
+    text-transform: uppercase;
+    font-size: x-small;    
+}
+
+/* Carousel Styles */
+.carousel-inner img {
+    width: 100%;
+    height: 500px;
+    object-fit: fill;
+    background-color: black;
+}
+
+.carousel {
+    max-width: 950px;
+    margin: 0 auto;
+}
+
+/* Game Card Styles */
+.game-card .card {
+    background-color: #21779e; /* Background color of the card */
+    border: none; /* No border */
+    color: white; /* Text color */
+    margin: 15px; /* Margin around card */
+}
+
+/* Row Styles */
+.row {
+    margin-left: 0; /* Remove left margin */
+    margin-right: 0; /* Remove right margin */
+}
+
+
+/* Card Body Styles */
+.card-body {
+    display: flex; /* Flexbox for layout */
+    flex-direction: column; /* Stack items vertically */
+    justify-content: space-between; /* Space between items */
+}
+
+/* Popover Styles on Hover */
+.game-card:hover .popover {
+    transform: scale(1.05); /* Scale effect on hover */
+    display: block; /* Display popover */
+}
+
+/* Card Styles */
+.card {
+    width: 100%; /* Full width for cards */
+    height: 600px; /* Fixed height */
+}
+
+/* Card Image Styles */
+.card-img-top {
+    width: 100%; /* Full width for images */
+    height: 350px; /* Fixed height */
+    object-fit: cover; /* Cover image without distortion */
+    border-radius: 0.25rem 0.25rem 0 0; /* Rounded top corners */
+}
+
+/* Popover Styles */
+.popover {
+    color: #171a21; /* Text color */
+    background-color: #f0efeb; /* Background color */
+    border: 1px solid #ccc; /* Border */
+    padding: 10px; /* Padding inside popover */
+    border-radius: 5px; /* Rounded corners */
+    position: absolute; /* Positioning */
+    z-index: 000; /* Stack order */
+    display: none; /* Hidden by default */
+    max-width: 300px; /* Maximum width */
+    max-height: 170px; /* Maximum height */
+    overflow-y: auto; /* Scroll overflow */
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1); /* Shadow effect */
+}
+
+/* Offer Card Styles */
+.offer-card {
+    background-color: #1e2a38; /* Background color */
+    border-radius: 5px; /* Rounded corners */
+    padding: 15px; /* Padding */
+    color: white; /* Text color */
+    text-align: center; /* Center-align text */
+    margin-bottom: 20px; /* Space below card */
+}
+
+/* Offer Image Styles */
+.offer-card img {
+    max-height: 200px; /* Maximum height for images */
+    object-fit: cover; /* Cover image without distortion */
+    border-radius: 2px; /* Rounded corners */
+    margin-bottom: 10px; /* Space below image */
+}
+
+/* Offer Info Heading Styles */
+.offer-info h5 {
+    font-size: 1.2em; /* Font size */
+    margin-bottom: 10px; /* Space below */
+}
+
+/* Offer Info Paragraph Styles */
+.offer-info p {
+    margin-bottom: 5px; /* Space below */
+}
+
+/* Discount Styles */
+.discount {
+    color: #aee81a; /* Green color for discounts */
+    font-weight: bold; /* Bold text */
+}
+
+/* Price Styles */
+.price {
+    color: #ffffff; /* Price text color */
+}
+
+/* Original Price Styles */
+.price del {
+    color: #cccccc; /* Color for strikethrough price */
+}
+
+/* Footer Styles */
+footer {
+    background-color: #171a21;
+    color: #fff;
+    padding: 20px;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+footer .footer-content ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+footer .footer-content li {
+    margin: 5px 20px;
+}
+
+footer .footer-content a {
+    color: #fff;
+    text-decoration: none;
+}
+
+footer .footer-content a:hover {
+    color: #ccc;
+}
+
+.carousel-inner-new {
+    display: flex;
+    margin-left: 45px;
+}
+
+
+.card-new {
+    position: relative; /* Ensures title overlays the image */
+    width: 222.91px;
+    height: 225.6px;
+    border: none;
+    text-align: center;
+    background-color: #34495e;
+    color: white;
+    overflow: hidden;
+}
+
+.card-title-new {
+    position: absolute; /* Makes it overlay the image */
+    top: 0; /* Aligns it to the top of the card */
+    left: 0;
+    width: 100%; /* Spans the width of the card */
+    padding: 5px 0;
+    background-color: rgba(0, 0, 0, 0.7); /* Semi-transparent background for readability */
+    color: white;
+    font-size: 16px;
+    text-align: center;
+    z-index: 2; /* Ensures it is above the image */
+}
+
+.card-new img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.carousel-control-prev-icon-new, .carousel-control-next-icon-new {
+    background-color: #34495e;
+}
+
+.browsebycat {
+    margin-left: 285px;
+    margin-top: 50px;
+}
+
+.availablegames {
+    margin-left: 258px;
+    margin-right: 288px;
+    margin-top: 30px;
+}
+.availablegames-text {
+    margin-left: 30px;
+}
